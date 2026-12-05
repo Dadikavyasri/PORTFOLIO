@@ -2,7 +2,7 @@
 
 A modern, responsive personal portfolio website built to showcase my skills, projects, experience, and certifications. Designed with a clean UI, smooth interactions, and a fully data-driven structure so content can be updated easily.
 
-**Live Demo:** (https://your-portfolio-link.vercel.app)
+**Live Demo:** https://my-portfolio-omega-rust-96.vercel.app
 
 ---
 
@@ -144,7 +144,7 @@ This project can be deployed easily on platforms such as **Vercel**, **Netlify**
 
 **Dadi Kavya Sri**
 
-- GitHub: [@Dadikavyasri](https://github.com/Dadikavyasri)
+- GitHub: https://github.com/Dadikavyasri
 - LinkedIn: https://www.linkedin.com/in/kavya-sri-dadi-257849325/
 - Email: dadikavyasri7@gmail.com
 
